@@ -1,0 +1,8 @@
+{
+  "DB_USER": "root",
+  "DB_PASSWORD": "Cn12345678",
+  "DB_HOST": "localhost",
+  "DB_PORT": 3306,
+  "DB_NAME": "transfer_credit_applier",
+  "FEISHU_WEBHOOK": "https://open.feishu.cn/open-apis/bot/v2/hook/0b5e6f16-97b4-4c80-b4b8-1f8126e9c8a1"
+}

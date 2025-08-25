@@ -1,0 +1,8 @@
+-- 新增上游推送业务字段
+ALTER TABLE data_records 
+ADD COLUMN name VARCHAR(64),
+ADD COLUMN mobile VARCHAR(32),
+ADD COLUMN plate_no VARCHAR(32),
+ADD COLUMN purchase_type VARCHAR(16),
+ADD COLUMN province VARCHAR(32),
+ADD COLUMN city VARCHAR(32);
